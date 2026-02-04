@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chatbot WhatsApp Business - Turismo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <p class="badge">WhatsApp Business</p>
+          <h1>Assistente de Turismo Nacional &amp; Internacional</h1>
+          <p class="subtitle">
+            Atendimento especializado para roteiros, cotações e suporte ao viajante.
+          </p>
+        </div>
+        <button class="status">Online</button>
+      </header>
+
+      <main class="content">
+        <section class="chat">
+          <div class="chat-header">
+            <div>
+              <h2>Chatbot Especialista</h2>
+              <p>Tempo médio de resposta: 30s</p>
+            </div>
+            <span class="tag">Turismo VIP</span>
+          </div>
+
+          <div class="messages" id="messages">
+            <div class="message bot">
+              <div class="avatar">BT</div>
+              <div>
+                <p>
+                  Olá! Sou seu especialista em turismo nacional e internacional. Posso ajudar com
+                  pacotes, vistos, seguros e roteiros personalizados.
+                </p>
+                <p>
+                  Deseja <strong>cotar uma viagem</strong> ou fazer o <strong>cadastro da sua
+                  empresa</strong>?
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="composer" id="composer">
+            <input
+              type="text"
+              id="userMessage"
+              placeholder="Escreva sua mensagem..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Enviar</button>
+          </form>
+
+          <div class="quick-actions">
+            <button type="button" data-message="Quero cotar um pacote nacional.">Cotar pacote nacional</button>
+            <button type="button" data-message="Preciso de um roteiro internacional.">Roteiro internacional</button>
+            <button type="button" data-message="Como funciona o cadastro da empresa?">Cadastro da empresa</button>
+          </div>
+        </section>
+
+        <aside class="panel">
+          <div class="panel-header">
+            <h2>Cadastro da Empresa</h2>
+            <p>Complete os dados para atendimento corporativo.</p>
+          </div>
+          <form class="panel-form" id="companyForm">
+            <label>
+              Nome da empresa
+              <input type="text" name="companyName" placeholder="Ex: Viagens Horizonte" required />
+            </label>
+            <label>
+              Endereço completo
+              <input type="text" name="companyAddress" placeholder="Rua, número, cidade, estado" required />
+            </label>
+            <label>
+              Redes sociais
+              <input type="text" name="companySocial" placeholder="Instagram, LinkedIn, Facebook" />
+            </label>
+            <label>
+              Contato (telefone)
+              <input type="tel" name="companyPhone" placeholder="(11) 91234-5678" required />
+            </label>
+            <label>
+              Nome do atendente
+              <input type="text" name="attendantName" placeholder="Nome e sobrenome" required />
+            </label>
+            <button type="submit">Salvar cadastro</button>
+          </form>
+
+          <div class="summary" id="companySummary" aria-live="polite"></div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
